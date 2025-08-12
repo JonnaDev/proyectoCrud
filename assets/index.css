@@ -1,0 +1,126 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #b3d1f0;
+    color: #333;
+    padding: 20px;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f2937;
+}
+
+/* Contenedor del formulario */
+.formulario {
+    background: #ffffff;
+    padding: 20px;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="password"] {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.formulario input:focus {
+    border-color: #2563eb; /* azul */
+}
+
+/* Botón principal */
+.formulario button {
+    display: inline-block;
+    background: #57c779;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.formulario button:hover {
+    background: #1e40af;
+}
+
+/* Tabla */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.table th, .table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.table th {
+    background: #f3f4f6;
+    font-weight: bold;
+}
+
+.table tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+/* Botones en tabla */
+.table button {
+    background: #16a34a; /* verde */
+    color: white;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.table button:hover {
+    opacity: 0.85;
+}
+
+.table button:last-child {
+    background: #dc2626; /* rojo */
+}
+
+
+.mensaje{
+    background-color: #909791;
+    border-radius: 10px;
+    border: 2px #b3d1f0;
+    color: #ffffff; 
+    width: 150px;
+    height: 50px;
+    margin: 10px;
+    margin-left: 30%;
+    text-align: center;
+    box-shadow: #1f2937;
+}
+
