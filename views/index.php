@@ -35,6 +35,10 @@ if ($result) {
         <div class="mensaje"><?= htmlspecialchars($_GET['mensaje']) ?></div>
         <?php endif; ?>
 
+        <?php if (isset($_GET['success'])): ?>
+        <div class="mensaje"><?= htmlspecialchars($_GET['success']) ?></div>
+        <?php endif; ?>
+
         <form action="../controllers/create_user.php" method="post">
             <label for="user_name">Nombre</label>
             <input type="text" name="user_name" id="user_name" required>
